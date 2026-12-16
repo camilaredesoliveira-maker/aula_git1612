@@ -1,3 +1,14 @@
-# Meu Portfólio
+# Portfólio Profissional
+## Descrição
 
-Projeto desenvolvido nas aulas de controle de versão com Git. 
+Projeto do cruso Técnico em Desenvolvimento de Sistemas.
+
+## Tecnologias
+- HTML e CSS.
+- Git e GitHub.
+
+## Autor
+Camila Oliveira.
+
+## Como executar
+Abra index.html no navegador.
